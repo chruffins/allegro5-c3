@@ -1,0 +1,27 @@
+{
+  "langrev": "1",
+  "warnings": [ "no-unused" ],
+  "authors": [ "chruffins" ],
+  "version": "0.1.0",
+  "sources": [ "src/**" ],
+  "test-sources": [ "test/**" ],
+  "output": "build",
+  "targets": {
+    "allegro5-c3": {
+      "type": "static-lib",
+      "linker-search-paths": [ "C:/Users/chris/libs/allegro5/allegro/build/native/v143/x64/lib" ],
+      "linked-libraries": [
+        "allegro",
+        "allegro_primitives",
+        "allegro_image",
+        "allegro_font",
+        "allegro_ttf",
+        "allegro_audio",
+        "allegro_acodec",
+        "allegro_color",
+        "allegro_dialog",
+        "allegro_video"
+      ]
+    }
+  }
+}

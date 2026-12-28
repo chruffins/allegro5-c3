@@ -1,0 +1,6 @@
+build/
+*.obj
+*.lib
+*.pdb
+*.exe
+*.c3l
