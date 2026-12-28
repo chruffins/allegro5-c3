@@ -1,6 +1,6 @@
 # allegro5-c3
 
-Idiomatic [C3](https://c3-lang.org/) bindings for [Allegro 5](https://liballeg.org/) (core library + addons), organized into logical sub-modules modeled after `allegro5-zig`.
+[C3](https://c3-lang.org/) bindings for [Allegro 5](https://liballeg.org/) (core library + addons).
 
 ## Module Layout
 
@@ -51,9 +51,21 @@ All modules live under `src/` in the `allegro5::*` namespace:
 
 ## Building & Testing
 
-Configured for `c3c` 0.8.7 with Allegro 5.2.11 at `C:/Users/chris/libs/allegro5/allegro/build/native/v143/x64/lib`:
+Configured for `c3c` 0.8.7 with Allegro 5.2.11.
 
 ```powershell
 c3c build
 c3c test
 ```
+
+## Using as a `.c3l` library
+
+This repository includes a [`manifest.json`](manifest.json) providing the `allegro5` library so it can be used directly as an `allegro5.c3l` directory or zip archive:
+
+```json
+{
+  "dependencies": [ "allegro5" ],
+  "linker-search-paths": [ "/path/to/allegro5/lib" ]
+}
+```
+

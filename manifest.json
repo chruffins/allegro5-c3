@@ -1,0 +1,111 @@
+{
+  "version": "0.1.0",
+  "provides": "allegro5",
+  "sources": [
+    "src/acodec.c3",
+    "src/allegro5.c3",
+    "src/audio.c3",
+    "src/color.c3",
+    "src/config.c3",
+    "src/dialog.c3",
+    "src/display.c3",
+    "src/events.c3",
+    "src/file.c3",
+    "src/filesystem.c3",
+    "src/fixed.c3",
+    "src/font.c3",
+    "src/graphics.c3",
+    "src/image.c3",
+    "src/joystick.c3",
+    "src/keyboard.c3",
+    "src/memory.c3",
+    "src/menu.c3",
+    "src/misc.c3",
+    "src/monitor.c3",
+    "src/mouse.c3",
+    "src/path.c3",
+    "src/primitives.c3",
+    "src/shader.c3",
+    "src/system.c3",
+    "src/threads.c3",
+    "src/time.c3",
+    "src/timer.c3",
+    "src/touch.c3",
+    "src/transform.c3",
+    "src/ttf.c3",
+    "src/utf8.c3",
+    "src/video.c3"
+  ],
+  "targets": {
+    "windows-x64": {
+      "linked-libraries": [
+        "allegro",
+        "allegro_primitives",
+        "allegro_image",
+        "allegro_font",
+        "allegro_ttf",
+        "allegro_audio",
+        "allegro_acodec",
+        "allegro_color",
+        "allegro_dialog",
+        "allegro_video"
+      ]
+    },
+    "linux-x64": {
+      "linked-libraries": [
+        "allegro",
+        "allegro_primitives",
+        "allegro_image",
+        "allegro_font",
+        "allegro_ttf",
+        "allegro_audio",
+        "allegro_acodec",
+        "allegro_color",
+        "allegro_dialog",
+        "allegro_video"
+      ]
+    },
+    "linux-x86": {
+      "linked-libraries": [
+        "allegro",
+        "allegro_primitives",
+        "allegro_image",
+        "allegro_font",
+        "allegro_ttf",
+        "allegro_audio",
+        "allegro_acodec",
+        "allegro_color",
+        "allegro_dialog",
+        "allegro_video"
+      ]
+    },
+    "macos-aarch64": {
+      "linked-libraries": [
+        "allegro",
+        "allegro_primitives",
+        "allegro_image",
+        "allegro_font",
+        "allegro_ttf",
+        "allegro_audio",
+        "allegro_acodec",
+        "allegro_color",
+        "allegro_dialog",
+        "allegro_video"
+      ]
+    },
+    "macos-x64": {
+      "linked-libraries": [
+        "allegro",
+        "allegro_primitives",
+        "allegro_image",
+        "allegro_font",
+        "allegro_ttf",
+        "allegro_audio",
+        "allegro_acodec",
+        "allegro_color",
+        "allegro_dialog",
+        "allegro_video"
+      ]
+    }
+  }
+}
